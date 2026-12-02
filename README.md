@@ -2,7 +2,7 @@
 
 A lightweight, asynchronous telemetry ingestion and athletic recovery engine built on Spring Boot 3, Java 21 Virtual Threads, and Groq's LPU infrastructure.
 
-[![Swagger Docs](https://img.shields.io/badge/Swagger-Interactive_UI-brightgreen)](https://pulsefit-backend-joej.onrender.com/swagger-ui.html)
+[![Swagger Docs](https://img.shields.io/badge/Swagger-Interactive_UI-brightgreen)](https://pulsefit-backend-joej.onrender.com/swagger-ui/index.html)
 [![Live API](https://img.shields.io/badge/Render-Deployed-blue)](https://pulsefit-backend-joej.onrender.com)
 [![Java 21](https://img.shields.io/badge/Java-21_Virtual_Threads-orange)](https://openjdk.org/projects/loom/)
 
@@ -21,7 +21,7 @@ Most AI integrations are slow, blocking, or fragile when external APIs drop. I b
 
 You can test the entire pipeline directly in your browser without cloning or running Postman:
 
-👉 **[Open Interactive Swagger UI](https://pulsefit-backend-joej.onrender.com/swagger-ui.html)**
+👉 **[Open Interactive Swagger UI](https://pulsefit-backend-joej.onrender.com/swagger-ui/index.html)**
 
 ### Quick Test Flow in Swagger:
 1. **Ingest Telemetry:** Send a `POST` to `/api/v1/telemetry` with your workout details.
