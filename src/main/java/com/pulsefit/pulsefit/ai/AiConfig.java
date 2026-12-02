@@ -29,7 +29,7 @@ public class AiConfig {
             return OpenAiChatModel.builder()
                     .baseUrl("https://api.groq.com/openai/v1")
                     .apiKey(groqApiKey)
-                    .modelName("llama-3.3-70b-versatile")
+                    .modelName("openai/gpt-oss-120b")
                     .temperature(0.7)
                     .timeout(Duration.ofSeconds(30))
                     .build();
